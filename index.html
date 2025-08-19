@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arch Linux KDE Desktop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="desktop">
+        <div id="icon-grid">
+            <div class="icon" data-app="firefox">
+                <img src="https://icon.icepanel.io/Technology/svg/Firefox.svg" alt="Firefox">
+                <span>Firefox</span>
+            </div>
+            <div class="icon" data-app="dolphin">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/fd/Dolphin_icon_25.04.svg" alt="Dolphin">
+                <span>Dolphin</span>
+            </div>
+            <div class="icon" data-app="konsole">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Konsole_icon.svg" alt="Konsole">
+                <span>Konsole</span>
+            </div>
+            <div class="icon" data-app="kate">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Breezeicons-apps-48-kate.svg" alt="Kate">
+                <span>Kate</span>
+            </div>
+            <div class="icon" data-app="gwenview">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/42/Gwenview_Icon.svg" alt="Gwenview">
+                <span>Gwenview</span>
+            </div>
+            <div class="icon" data-app="vlc">
+                <img src="https://placehold.co/64x64/ff8800/000000?text=VLC" alt="VLC">
+                <span>VLC</span>
+            </div>
+            <div class="icon" data-app="discover">
+                <img src="https://placehold.co/64x64/3498db/ffffff?text=Discover" alt="Discover">
+                <span>Discover</span>
+            </div>
+            <div class="icon" data-app="settings">
+                <img src="https://placehold.co/64x64/95a5a6/ffffff?text=Settings" alt="System Settings">
+                <span>Settings</span>
+            </div>
+            <div class="icon" data-app="kmail">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Mail-client-Breeze-Icon.svg" alt="KMail">
+                <span>KMail</span>
+            </div>
+            <div class="icon" data-app="krita">
+                <img src="https://placehold.co/64x64/e74c3c/ffffff?text=Krita" alt="Krita">
+                <span>Krita</span>
+            </div>
+        </div>
+    </div>
+    <div id="taskbar">
+        <div id="start-button">
+            <img src="https://icon.icepanel.io/Technology/svg/Arch-Linux.svg" alt="Start Menu">
+        </div>
+        <div id="taskbar-icons">
+            <!-- Pinned application icons will be added here -->
+        </div>
+        <div id="system-tray">
+            <div id="clock"></div>
+            <div id="volume-control"></div>
+        </div>
+    </div>
+
+    <div id="start-menu" class="hidden">
+        <ul>
+            <li>Firefox</li>
+            <li>Dolphin</li>
+            <li>Konsole</li>
+            <li>Kate</li>
+            <li>Gwenview</li>
+            <li>VLC</li>
+            <li>Discover</li>
+            <li>System Settings</li>
+            <li>KMail</li>
+            <li>Krita</li>
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
